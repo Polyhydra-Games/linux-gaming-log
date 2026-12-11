@@ -111,3 +111,7 @@ Override `PATH_PREFIX` (for example `PATH_PREFIX=/`) if you attach a custom doma
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) (also for bots). The default branch is
 `main`; there is no `dev` branch here, unlike mindblank.
+
+## Issues
+
+Issues for this repository are tracked in Jira, in the [MIG project](https://polyhydra.atlassian.net/browse/MIG), under the label `gh-linux-gaming-log`. GitHub Issues here are no longer used for new work, and the open ones were moved to Jira on 2026-12-11.
